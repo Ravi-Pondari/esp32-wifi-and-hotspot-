@@ -1,0 +1,16 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.espIdfPathWin": "C:\\Users\\leela\\esp\\v5.4.1\\esp-idf",
+  "idf.toolsPathWin": "C:\\Users\\leela\\.espressif",
+  "idf.pythonInstallPath": "C:\\Users\\leela\\.espressif\\tools\\idf-python\\3.11.2\\python.exe",
+  "files.associations": {
+    "event_groups.h": "c",
+    "esp_mac.h": "c",
+    "esp_wifi.h": "c",
+    "esp_log.h": "c"
+  },
+  "idf.openOcdConfigs": [
+    "board/esp32-wrover-kit-3.3v.cfg"
+  ],
+  "idf.flashType": "JTAG"
+}
